@@ -1,0 +1,108 @@
+/* ---- Glossary terms + card ---- */
+
+.mhg-term {
+  text-decoration: underline dotted;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--accent);
+  cursor: help;
+  border-radius: 3px;
+  transition: background-color 0.1s ease;
+}
+.mhg-term:hover,
+.mhg-term:focus {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  outline: none;
+}
+
+.mhg-card {
+  position: absolute;
+  z-index: 10000;
+  display: none;
+  max-width: 460px;
+  min-width: 240px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card-bg);
+  color: var(--fg);
+  box-shadow: 0 8px 28px var(--card-shadow);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.mhg-card-title {
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--accent);
+}
+
+.mhg-card-body > *:first-child,
+.mhg-card-example > *:nth-child(2) {
+  margin-top: 0;
+}
+.mhg-card-body > *:last-child,
+.mhg-card-example > *:last-child {
+  margin-bottom: 0;
+}
+
+.mhg-card-example {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.mhg-card-example-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.mhg-card pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 10px;
+  overflow: auto;
+  font-size: 0.85em;
+}
+.mhg-card code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.mhg-card :not(pre) > code {
+  background: var(--code-bg);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+.mhg-card-link {
+  margin-top: 10px;
+  font-size: 0.88rem;
+}
+.mhg-card-link a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+.mhg-card-actions {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  text-align: right;
+}
+.mhg-card-hide {
+  padding: 3px 10px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.mhg-card-hide:hover {
+  color: var(--fg);
+  border-color: var(--accent);
+}
+
